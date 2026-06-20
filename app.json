@@ -2,14 +2,16 @@
   "expo": {
     "name": "RestaurantOS",
     "slug": "RestaurantOS",
-    "version": "1.0.0",
-    "orientation": "portrait",
+  "version": "1.0.0",
+    "owner": "your-expo-username",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
+      "bundleIdentifier": "com.yourcompany.restaurantos",
       "supportsTablet": true
     },
     "android": {
+      "package": "com.yourcompany.restaurantos",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",

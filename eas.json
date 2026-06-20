@@ -1,0 +1,19 @@
+{
+  "build": {
+    "production": {
+      "releaseChannel": "production",
+      "android": {
+        "buildType": "apk"
+      },
+      "ios": {
+        "simulator": false
+      }
+    },
+    "preview": {
+      "releaseChannel": "preview",
+      "android": {
+        "buildType": "apk"
+      }
+    }
+  }
+}

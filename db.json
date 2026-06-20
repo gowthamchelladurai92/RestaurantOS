@@ -1,0 +1,6 @@
+{
+  "orders": [
+    { "id": 1, "table": 3, "items": ["Burger","Fries"], "total": 15.5, "status": "served" },
+    { "id": 2, "table": 1, "items": ["Pasta"], "total": 12.0, "status": "preparing" }
+  ]
+}
