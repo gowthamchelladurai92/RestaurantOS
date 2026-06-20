@@ -5,6 +5,10 @@ node_modules/
 
 # Expo
 .expo/
+.expo
+.expo-shared
+.DS_store
+package-lock.json
 dist/
 web-build/
 expo-env.d.ts
@@ -17,6 +21,7 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
+
 
 # Metro
 .metro-health-check*
